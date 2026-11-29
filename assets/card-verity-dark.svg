@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 270" width="580" height="270" fill="none">
+  <defs>
+    <linearGradient id="v-bg-d" x1="0" y1="0" x2="580" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0B0F" />
+      <stop offset="100%" stop-color="#111118" />
+    </linearGradient>
+    <radialGradient id="v-glow-d" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 40) rotate(135) scale(260 160)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#0B0B0F" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="v-beam-d" x1="48" y1="192" x2="532" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer & Inner Bezel -->
+  <rect x="0.5" y="0.5" width="579" height="269" rx="20" fill="url(#v-bg-d)" stroke="#FFFFFF" stroke-opacity="0.10" />
+  <rect x="1" y="1" width="578" height="268" rx="19.5" fill="url(#v-glow-d)" />
+  <rect x="8.5" y="8.5" width="563" height="253" rx="14" fill="#121219" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.07" />
+
+  <!-- Eyebrow Pill -->
+  <rect x="28" y="26" width="176" height="22" rx="11" fill="#1E1E2A" stroke="#6366F1" stroke-opacity="0.35" />
+  <circle cx="41" cy="37" r="3" fill="#6366F1" />
+  <text x="52" y="40.5" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#A5B4FC">FLAGSHIP · VERIFICATION</text>
+
+  <!-- Button-in-Button Arrow -->
+  <circle cx="534" cy="37" r="14" fill="#1E1E2A" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="534" y="41" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#E4E4E7">↗</text>
+
+  <!-- Title & Summary -->
+  <text x="28" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.6" fill="#FAFAFA">Verity (AI-FactCheck)</text>
+  <text x="28" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">Deterministic 0–100 claim scoring, 100% verbatim citation checks,</text>
+  <text x="28" y="120" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">SSRF &amp; prompt-injection defense, Postgres spend ledger, EN/RU UI.</text>
+
+  <!-- Mini 21st.dev Pipeline Diagram -->
+  <rect x="28" y="142" width="524" height="72" rx="10" fill="#0B0B10" stroke="#FFFFFF" stroke-opacity="0.07" />
+  <line x1="68" y1="178" x2="512" y2="178" stroke="url(#v-beam-d)" stroke-width="1.5" stroke-dasharray="3 3" />
+
+  <g transform="translate(42, 160)">
+    <rect width="84" height="36" rx="7" fill="#181822" stroke="#FFFFFF" stroke-opacity="0.12" />
+    <text x="42" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#E4E4E7">Ingest</text>
+    <text x="42" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="8.5" fill="#71717A">safeFetch</text>
+  </g>
+  <g transform="translate(154, 160)">
+    <rect width="92" height="36" rx="7" fill="#181822" stroke="#6366F1" stroke-opacity="0.4" />
+    <text x="46" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#C7D2FE">Claims</text>
+    <text x="46" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="8.5" fill="#818CF8">Zod Schema</text>
+  </g>
+  <g transform="translate(274, 160)">
+    <rect width="104" height="36" rx="7" fill="#181822" stroke="#8B5CF6" stroke-opacity="0.4" />
+    <text x="52" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#DDD6FE">Verify</text>
+    <text x="52" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="8.5" fill="#A78BFA">100% Verbatim</text>
+  </g>
+  <g transform="translate(406, 160)">
+    <rect width="132" height="36" rx="7" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.45" />
+    <text x="66" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#6EE7B7">Score 0–100</text>
+    <text x="66" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="8.5" fill="#34D399">Deterministic TS</text>
+  </g>
+
+  <!-- Tech Pills -->
+  <text x="28" y="242" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">TypeScript · Next.js · PostgreSQL · Zod</text>
+  <text x="552" y="242" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#10B981">● 38 Tests · CI · Docker</text>
+</svg>

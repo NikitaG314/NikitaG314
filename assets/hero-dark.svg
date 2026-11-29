@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" fill="none">
+  <defs>
+    <!-- Deep OLED canvas -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07070A" />
+      <stop offset="50%" stop-color="#0B0B10" />
+      <stop offset="100%" stop-color="#07070A" />
+    </linearGradient>
+
+    <!-- Subtle ambient radial orbs -->
+    <radialGradient id="orb-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 50) rotate(20) scale(420 200)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#07070A" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-violet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 210) rotate(-15) scale(380 180)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18" />
+      <stop offset="60%" stop-color="#6D28D9" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#07070A" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Machined top edge highlight -->
+    <linearGradient id="top-sheen" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#A5B4FC" stop-opacity="0.28" />
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle dot grid pattern -->
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045" />
+    </pattern>
+
+    <!-- Inner card glass gradient -->
+    <linearGradient id="inner-glass" x1="0" y1="12" x2="0" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14141B" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0C0C11" stop-opacity="0.94" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Bezel (Double-Bezel architecture) -->
+  <rect x="0.5" y="0.5" width="1199" height="255" rx="24" fill="url(#bg-grad)" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <rect x="1" y="1" width="1198" height="254" rx="23.5" fill="url(#dot-grid)" />
+  <rect x="1" y="1" width="1198" height="254" rx="23.5" fill="url(#orb-indigo)" />
+  <rect x="1" y="1" width="1198" height="254" rx="23.5" fill="url(#orb-violet)" />
+
+  <!-- Inner Core -->
+  <rect x="12.5" y="12.5" width="1175" height="231" rx="16" fill="url(#inner-glass)" stroke="#FFFFFF" stroke-opacity="0.09" />
+  <!-- Top machined specular highlight -->
+  <line x1="60" y1="13" x2="1140" y2="13" stroke="url(#top-sheen)" stroke-width="1" />
+
+  <!-- Main Display Title -->
+  <text x="56" y="96" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="58" font-weight="700" letter-spacing="-2.2" fill="#FAFAFA">Nikita Galeev</text>
+
+  <!-- Subtitle -->
+  <text x="58" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="500" letter-spacing="-0.3" fill="#C4B5FD">AI Engineer  ·  LLM Systems  ·  Multi-Agent Orchestration  ·  RAG</text>
+
+  <!-- Bottom Divider -->
+  <line x1="56" y1="170" x2="1144" y2="170" stroke="#FFFFFF" stroke-opacity="0.07" />
+
+  <!-- Engineering Principle / Tagline -->
+  <text x="56" y="208" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#A1A1AA">
+    <tspan fill="#6366F1" font-weight="600">principle:</tspan>
+    <tspan dx="10" fill="#D4D4D8">LLM owns decisions, code owns mechanics — bounded loops, typed outputs, observable runs.</tspan>
+  </text>
+
+  <!-- Subtle Right Corner Metric Pills -->
+  <g transform="translate(886, 189)">
+    <rect x="0.5" y="0.5" width="80" height="26" rx="8" fill="#18181F" stroke="#FFFFFF" stroke-opacity="0.08" />
+    <text x="40" y="17.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#A1A1AA">Agents</text>
+
+    <rect x="88.5" y="0.5" width="80" height="26" rx="8" fill="#18181F" stroke="#FFFFFF" stroke-opacity="0.08" />
+    <text x="128" y="17.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#A1A1AA">RAG</text>
+
+    <rect x="176.5" y="0.5" width="82" height="26" rx="8" fill="#18181F" stroke="#FFFFFF" stroke-opacity="0.08" />
+    <text x="217" y="17.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#A1A1AA">Evals</text>
+  </g>
+</svg>
