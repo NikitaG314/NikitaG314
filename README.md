@@ -31,8 +31,12 @@ I design and ship production LLM systems end to end — verifier-gated model esc
           <img src="./assets/card-aec-dark.svg" width="100%" alt="Adaptive Effort Cascade (aec) — Verifier-gated LLM escalation harness and statistical SQL benchmark" />
         </picture>
       </a>
-      <p align="right">
-        <sub>Companion agent skill:&nbsp; <a href="https://github.com/NikitaG314/escalation-cascade-Skill"><code>escalation-cascade-Skill</code> &nbsp;↗</a> &nbsp;·&nbsp; standalone verifier, budget &amp; Pareto skill for Claude Code, Codex &amp; Antigravity</sub>
+      <p>
+        <a href="https://github.com/NikitaG314/escalation-cascade-Skill">
+          <img src="https://img.shields.io/badge/AGENT%20SKILL-escalation--cascade--Skill%20%E2%86%97-6366F1?style=flat-square&labelColor=18181B" align="absmiddle" alt="escalation-cascade-Skill" />
+        </a>
+        &nbsp;
+        <strong>Standalone skill for Claude Code, Codex &amp; Antigravity</strong> — verifier-first gates, budget caps, prompt-cache rules &amp; Pareto scripts.
       </p>
     </td>
   </tr>
