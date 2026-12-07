@@ -13,23 +13,29 @@
 
 ## About
 
-I design and ship production LLM systems end to end — provider-agnostic inference layers, tool-using agents, hybrid retrieval pipelines, and schema-validated structured outputs with deterministic guardrails.
-
-```yaml
-name:      Nikita Galeev
-role:      AI Engineer
-focus:     LLM applications · multi-agent orchestration · RAG · evals
-principle: LLM owns decisions, code owns mechanics
-           bounded loops · typed outputs · observable runs
-```
+I design and ship production LLM systems end to end — verifier-gated model escalation cascades, provider-agnostic inference layers, tool-using agents, hybrid retrieval pipelines, and schema-validated outputs under strict cost, latency, and security guardrails.
 
 <br />
 
 ## Featured Work
 
-<!-- Tier S Flagships (#1 Verity, #2 Agent Loop) -> Tier A Core Systems (#3 RAG, #4 Traders) -> Tier B Applied Agents (#5 Sidekick, #6 Price Is Right) -->
+<!-- Tier S Flagships (#1 Adaptive Effort Cascade, #2 Verity, #3 Agent Loop) -> Tier A Core Systems (#4 RAG, #5 Traders) -> Tier B Applied Agents (#6 Sidekick, #7 Price Is Right) -->
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/NikitaG314/adaptive-effort-cascade">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aec-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-aec-light.svg" />
+          <img src="./assets/card-aec-dark.svg" width="100%" alt="Adaptive Effort Cascade (aec) — Verifier-gated LLM escalation harness and statistical SQL benchmark" />
+        </picture>
+      </a>
+      <p align="right">
+        <sub>Companion agent skill:&nbsp; <a href="https://github.com/NikitaG314/escalation-cascade-Skill"><code>escalation-cascade-Skill</code> &nbsp;↗</a> &nbsp;·&nbsp; standalone verifier, budget &amp; Pareto skill for Claude Code, Codex &amp; Antigravity</sub>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/NikitaG314/AI-FactCheck">
@@ -119,12 +125,13 @@ principle: LLM owns decisions, code owns mechanics
 
 | Domain | Approach |
 | :--- | :--- |
-| **LLM Integration** | Provider-agnostic routing (Anthropic, OpenAI, Gemini, DeepSeek, Groq, Grok, OpenRouter) with spend ledgers, fallbacks, and latency control |
-| **Agentic Systems** | Tool use, custom &amp; third-party MCP servers, evaluator-verifier loops, multi-framework orchestration |
-| **Agent Reliability** | Call budgets, concurrency gates, bounded repair rounds, deterministic scoring/fallbacks, SSRF &amp; prompt-injection defense |
+| **Inference Economics** | Verifier-gated effort &amp; model cascades, cost-accuracy Pareto analysis, pre-call USD/latency caps, prompt-cache-aware routing |
+| **LLM Integration** | Provider-agnostic adapters (Anthropic, OpenAI, Gemini, DeepSeek, Groq, OpenRouter) with spend ledgers, retries, and fallbacks |
+| **Agentic Systems** | Tool use, custom &amp; third-party MCP servers, evaluator-verifier loops, multi-framework orchestration, reusable `SKILL.md` packages |
+| **Agent Reliability** | Call budgets, concurrency gates, bounded repair rounds, read-only SQLite `set_authorizer` sandboxes, SSRF &amp; prompt-injection defense |
 | **Structured Output** | Strict schema-validated responses (Pydantic / Zod / JSON Schema) and middleware PII/safety guardrails |
 | **RAG &amp; Fine-Tuning** | LLM-assisted chunking, hybrid BM25 + vector retrieval, reranking, 100% verbatim citation checks, QLoRA fine-tuning on Modal |
-| **Evaluation &amp; Delivery** | Golden test sets, LLM-as-judge, Playwright MCP browser QA, keyless deterministic replay, Docker &amp; GitHub Actions CI |
+| **Evaluation &amp; Delivery** | Frozen held-out splits, paired bootstrap / McNemar / Holm-Bonferroni stats, Playwright MCP browser QA, `mypy --strict`, Docker &amp; CI |
 
 <br />
 
@@ -144,6 +151,7 @@ principle: LLM owns decisions, code owns mechanics
       <img src="https://img.shields.io/badge/Anthropic-18181B?style=flat-square&logo=anthropic&logoColor=FFFFFF" alt="Anthropic" />
       <img src="https://img.shields.io/badge/OpenAI-18181B?style=flat-square&logo=openai&logoColor=FFFFFF" alt="OpenAI" />
       <img src="https://img.shields.io/badge/Gemini-18181B?style=flat-square&logo=googlegemini&logoColor=4285F4" alt="Gemini" />
+      <img src="https://img.shields.io/badge/DeepSeek-18181B?style=flat-square" alt="DeepSeek" />
       <img src="https://img.shields.io/badge/Llama%203.2%20LoRA-18181B?style=flat-square&logo=meta&logoColor=0668E1" alt="Llama 3.2 LoRA" />
       <img src="https://img.shields.io/badge/Groq-18181B?style=flat-square" alt="Groq" />
       <img src="https://img.shields.io/badge/OpenRouter-18181B?style=flat-square" alt="OpenRouter" />
@@ -183,6 +191,8 @@ principle: LLM owns decisions, code owns mechanics
       <img src="https://img.shields.io/badge/Playwright-18181B?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" />
       <img src="https://img.shields.io/badge/Gradio-18181B?style=flat-square&logo=gradio&logoColor=FF7C00" alt="Gradio" />
       <img src="https://img.shields.io/badge/uv-18181B?style=flat-square&logo=uv&logoColor=DE5FE9" alt="uv" />
+      <img src="https://img.shields.io/badge/Ruff-18181B?style=flat-square&logo=ruff&logoColor=D7FF64" alt="Ruff" />
+      <img src="https://img.shields.io/badge/mypy%20----strict-18181B?style=flat-square" alt="mypy --strict" />
       <img src="https://img.shields.io/badge/GitHub%20Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
     </td>
   </tr>
