@@ -13,31 +13,26 @@
 
 ## About
 
-I design and ship production LLM systems end to end — verifier-gated model escalation cascades, provider-agnostic inference layers, tool-using agents, hybrid retrieval pipelines, and schema-validated outputs under strict cost, latency, and security guardrails.
+I design and ship production LLM systems end to end — hybrid RAG pipelines with regression gates, verifier-gated model escalation cascades, provider-agnostic inference layers, and multi-agent MCP workflows under strict cost, latency, and security guardrails.
+
+&nbsp;[🌐 **Interactive AI Digital Twin & Portfolio (`twin-neon.vercel.app`) ↗**](https://twin-neon.vercel.app)
 
 <br />
 
 ## Featured Work
 
-<!-- Tier S Flagships (#1 Adaptive Effort Cascade, #2 Verity, #3 Agent Loop) -> Tier A Core Systems (#4 RAG, #5 Traders) -> Tier B Applied Agents (#6 Sidekick, #7 Price Is Right) -->
+<!-- Tier S Flagships (#1 Production Hybrid RAG Pipeline, #2 Verity, #3 Agent Loop) -> Tier A Core Systems (#4 Adaptive Effort Cascade, #5 Autonomous Traders, #6 AI Digital Twin v2) -> Tier B Applied Agents (#7 Sidekick, #8 Price Is Right) -->
 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/NikitaG314/adaptive-effort-cascade">
+      <a href="https://github.com/NikitaG314/RAG-pipeline">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aec-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-aec-light.svg" />
-          <img src="./assets/card-aec-dark.svg" width="100%" alt="Adaptive Effort Cascade (aec) — Verifier-gated LLM escalation harness and statistical SQL benchmark" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-rag-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-rag-light.svg" />
+          <img src="./assets/card-rag-dark.svg" width="100%" alt="Production Hybrid RAG Pipeline — FastAPI service with BM25 + ChromaDB RRF, validated LLM reranking, Prometheus tracing and 150-question eval suite" />
         </picture>
       </a>
-      <p>
-        <a href="https://github.com/NikitaG314/escalation-cascade-Skill">
-          <img src="https://img.shields.io/badge/AGENT%20SKILL-escalation--cascade--Skill%20%E2%86%97-6366F1?style=flat-square&labelColor=18181B" align="absmiddle" alt="escalation-cascade-Skill" />
-        </a>
-        &nbsp;
-        <strong>Standalone skill for Claude Code, Codex &amp; Antigravity</strong> — verifier-first gates, budget caps, prompt-cache rules &amp; Pareto scripts.
-      </p>
     </td>
   </tr>
   <tr>
@@ -62,14 +57,14 @@ I design and ship production LLM systems end to end — verifier-gated model esc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/NikitaG314/RAG-pipeline">RAG Pipeline</a> &nbsp;↗</h4>
+      <h4><a href="https://github.com/NikitaG314/adaptive-effort-cascade">Adaptive Effort Cascade (aec)</a> &nbsp;↗</h4>
       <p>
-        <sub><code>RETRIEVAL · EVALUATION</code></sub>&nbsp;&nbsp;<a href="https://github.com/NikitaG314/RAG-pipeline/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/NikitaG314/RAG-pipeline/ci.yml?style=flat-square&label=CI&color=10B981&labelColor=18181B" height="16" align="absmiddle" alt="CI" /></a>
+        <sub><code>INFERENCE ECONOMICS · EVALS</code></sub>&nbsp;&nbsp;<a href="https://github.com/NikitaG314/adaptive-effort-cascade/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/NikitaG314/adaptive-effort-cascade/ci.yml?style=flat-square&label=CI&color=10B981&labelColor=18181B" height="16" align="absmiddle" alt="CI" /></a>&nbsp;&nbsp;<a href="https://github.com/NikitaG314/escalation-cascade-Skill"><img src="https://img.shields.io/badge/SKILL.md-%E2%86%97-6366F1?style=flat-square&labelColor=18181B" height="16" align="absmiddle" alt="escalation-cascade-Skill" /></a>
       </p>
       <p>
-        Production RAG pipeline combining LLM-based chunking, query rewriting, dual-query vector search, hybrid BM25 + RRF, and validated LLM reranking — backed by 10 automated tests and a <strong>150-question retrieval/answer evaluation dashboard</strong>.
+        Verifier-gated text-to-SQL escalation harness inside a read-only SQLite sandbox under strict USD/latency caps — lifted frozen held-out accuracy (<code>n=76</code>) from <strong>63.2% to 81.6%</strong> (93.4% with bounded retry/best-of-N).
       </p>
-      <p><code>Python</code> · <code>Hybrid BM25 + Vector</code> · <code>Gradio</code> · <code>Evals</code></p>
+      <p><code>Python 3.12</code> · <code>SQLite Sandbox</code> · <code>mypy --strict</code> · <code>Evals</code></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/NikitaG314/Autonomous-Traders">Autonomous Traders</a> &nbsp;↗</h4>
@@ -84,6 +79,16 @@ I design and ship production LLM systems end to end — verifier-gated model esc
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://twin-neon.vercel.app">AI Digital Twin v2 (Live)</a> &nbsp;↗</h4>
+      <p>
+        <sub><code>FASTAPI · NEXT.JS · SSE AGENT</code></sub>
+      </p>
+      <p>
+        Hybrid Next.js 16 + Python FastAPI portfolio running a tool-calling agent with multi-provider failover, SSE Markdown &amp; UI card streaming, unanswered-question telemetry, Telegram lead alerts, and a 5-layer prompt-injection firewall.
+      </p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>Next.js</code> · <code>SSE</code> · <code>Guardrails</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/NikitaG314/langchain-sidekick">Sidekick</a> &nbsp;↗</h4>
       <p><sub><code>BROWSER · GUARDRAILS &amp; HITL</code></sub></p>
       <p>
@@ -91,7 +96,9 @@ I design and ship production LLM systems end to end — verifier-gated model esc
       </p>
       <p><code>Python</code> · <code>LangChain</code> · <code>Playwright</code> · <code>Telegram</code></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4><a href="https://github.com/NikitaG314/Price-is-right">The Price Is Right</a> &nbsp;↗</h4>
       <p><sub><code>FINE-TUNING · SERVERLESS GPU</code></sub></p>
       <p>
@@ -165,6 +172,7 @@ I design and ship production LLM systems end to end — verifier-gated model esc
     <td><strong>Agent Frameworks</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Google%20ADK-18181B?style=flat-square&logo=google&logoColor=4285F4" alt="Google ADK" />
+      <img src="https://img.shields.io/badge/LangGraph-18181B?style=flat-square&logo=langchain&logoColor=FFFFFF" alt="LangGraph" />
       <img src="https://img.shields.io/badge/OpenAI%20Agents%20SDK-18181B?style=flat-square&logo=openai&logoColor=FFFFFF" alt="OpenAI Agents SDK" />
       <img src="https://img.shields.io/badge/LangChain-18181B?style=flat-square&logo=langchain&logoColor=FFFFFF" alt="LangChain" />
       <img src="https://img.shields.io/badge/CrewAI-18181B?style=flat-square" alt="CrewAI" />
