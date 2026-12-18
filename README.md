@@ -15,7 +15,7 @@
 
 I design and ship production LLM systems end to end — hybrid RAG pipelines with regression gates, verifier-gated model escalation cascades, provider-agnostic inference layers, and multi-agent MCP workflows under strict cost, latency, and security guardrails.
 
-&nbsp;[🌐 **Interactive AI Digital Twin & Portfolio (`twin-neon.vercel.app`) ↗**](https://twin-neon.vercel.app)
+&nbsp;[🌐 **Interactive AI Digital Twin & Portfolio ↗**](https://twin-neon.vercel.app)
 
 <br />
 
